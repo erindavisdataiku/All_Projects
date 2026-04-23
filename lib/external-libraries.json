@@ -4,6 +4,10 @@
       "remote": "git@github.com:erindavisdataiku/Sample-Sedgwick-Project.git",
       "checkout": "refs/heads/main",
       "remotePath": "",
+      "lastHash": "75aa7ed572c9299eb08c30000dd41a86fba01041",
+      "conflictingFiles": [],
+      "resolvedFiles": [],
+      "faultyHash": "",
       "isDirty": false
     }
   },
