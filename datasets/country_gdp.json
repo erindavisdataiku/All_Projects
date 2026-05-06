@@ -70,7 +70,6 @@
   },
   "tags": [],
   "params": {
-    "uploadBoxId": "71673d68fb6bc9bfa6a86cbffc2a4be4d3f3bc1b106edafcaab9373bd2e9221d",
     "uploadConnection": "Default (in DSS data dir.)",
     "notReadyIfEmpty": false,
     "filesSelectionRules": {
