@@ -177,8 +177,9 @@
       "skipStorageConflictCheck": false
     }
   },
-  "name": "Sedgwick_Golden_Example",
+  "name": "Copy_of_Sedgwick_Sample_Project",
   "projectStatus": "Sandbox",
+  "imgPattern": 5,
   "metrics": {
     "probes": [],
     "engineConfig": {
